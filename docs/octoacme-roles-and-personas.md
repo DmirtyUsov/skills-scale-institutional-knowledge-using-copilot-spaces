@@ -24,7 +24,12 @@ Developers design, build, test, and deliver software components. They collaborat
 ### Typical Communication
 - Daily standups and sprint planning
 - PR descriptions and code review comments
-- Technical design docs when needed
+- Technical design documentation
+
+### Interactions with Existing Roles
+- Work with Product Managers to clarify outcomes and acceptance criteria.
+- Coordinate plans and dependencies with Project Managers.
+- Collaborate with UX/Design, QA, Security, and Platform roles.
 
 ---
 
@@ -45,21 +50,26 @@ Product Managers define what should be built to deliver customer and business va
 - Ensure product-market fit and usability
 
 ### Typical Communication
-- Weekly alignment with PM and engineering leads
+- Weekly alignment with Project Managers and engineering leads
 - Roadmap updates and stakeholder briefings
-- Acceptance criteria and feature specs
+- Acceptance criteria and feature specifications
+
+### Interactions with Existing Roles
+- Align scope and priorities with Project Managers.
+- Translate stakeholder needs with the help of Business Analysts.
+- Work with UX/Design, Developers, Data, and Support roles.
 
 ---
 
 ## Project Managers
 
 ### Role Summary
-Project Managers coordinate delivery activities, manage schedules, risks, and communications. They enable the team to deliver on commitments efficiently.
+Project Managers coordinate delivery activities, manage schedules, risks, and communications. They enable the team to deliver commitments efficiently.
 
 ### Responsibilities
 - Create and maintain project plans and timelines
 - Manage risks, dependencies, and resource constraints
-- Facilitate meetings (kickoff, planning, retrospectives)
+- Facilitate meetings, including kickoff and retrospectives
 - Ensure consistent project documentation and status reporting
 - Coordinate cross-team and stakeholder communication
 
@@ -71,11 +81,139 @@ Project Managers coordinate delivery activities, manage schedules, risks, and co
 ### Typical Communication
 - Weekly status updates and stakeholder reports
 - Risk registers and decision logs
-- Coordination via project boards and meeting facilitation
+- Project boards and meeting facilitation
+
+### Interactions with Existing Roles
+- Coordinate delivery plans with Product Managers and Delivery Facilitators.
+- Track technical dependencies with Developers and Platform Engineers.
+- Coordinate release readiness, risks, communications, and escalation.
 
 ---
 
-## How these personas are used in the exercise
-- Use these persona definitions to frame scenarios and sample interactions in the Skills Exercise.
-- Each persona can be used as a persona prompt for Copilot Spaces to shape role-specific guidance.
+## Scrum Master / Delivery Facilitator
 
+### Role Summary
+Facilitates team processes, continuous improvement, and impediment removal while helping the team work effectively and safely.
+
+### Responsibilities
+- Facilitate standups, retrospectives, planning sessions, and reviews
+- Identify and remove delivery impediments
+- Coach the team on iterative delivery and agile practices
+- Promote psychological safety and constructive feedback
+- Track process improvements and improvement actions
+
+### Goals
+- Improve delivery predictability and team effectiveness
+- Reduce recurring blockers and process friction
+- Strengthen continuous improvement
+
+### Typical Communication
+- Daily team ceremonies
+- Retrospective reports and improvement backlogs
+- Regular coordination with Project Managers
+
+### Interactions with Existing Roles
+- Supports Developers and QA in resolving team-level blockers.
+- Partners with Project Managers on delivery flow without duplicating delivery planning responsibilities.
+- Helps Product Managers maintain a healthy backlog and effective stakeholder participation.
+
+---
+
+## Business Analyst
+
+### Role Summary
+Turns stakeholder and business needs into clear, measurable requirements and acceptance criteria.
+
+### Responsibilities
+- Gather, analyze, and document stakeholder requirements
+- Define measurable acceptance criteria and process flows
+- Identify assumptions, dependencies, and unresolved decisions
+- Maintain requirements traceability
+- Support validation of delivered functionality
+
+### Goals
+- Reduce ambiguity and rework
+- Ensure requirements reflect real stakeholder needs
+- Improve traceability from need to outcome
+
+### Typical Communication
+- Stakeholder workshops and interviews
+- Requirements specifications and process diagrams
+- Backlog refinement sessions
+
+### Interactions with Existing Roles
+- Connects Stakeholders and Product Managers with Developers.
+- Helps QA translate requirements into test scenarios.
+- Provides Project Managers with refined dependencies and decision requirements.
+
+---
+
+## UX/Design Lead
+
+### Role Summary
+Owns the usability, accessibility, visual consistency, and overall customer experience of proposed solutions.
+
+### Responsibilities
+- Research customer needs and usability risks
+- Create prototypes and interaction designs
+- Define accessibility and design standards
+- Review implementations for design quality
+- Incorporate usability findings into future iterations
+
+### Goals
+- Improve usability and customer satisfaction
+- Prevent expensive design rework
+- Ensure accessible and consistent experiences
+
+### Typical Communication
+- Design reviews and usability sessions
+- Prototypes and design specifications
+- Feedback sessions with Product and Engineering
+
+### Interactions with Existing Roles
+- Works with Product Managers to align design with customer outcomes.
+- Collaborates with Developers on feasible implementation.
+- Partners with Data Analysts on experimentation and usability evidence.
+- Coordinates acceptance with QA and stakeholders.
+
+---
+
+## Release Manager
+
+### Role Summary
+Coordinates release readiness, deployment activities, rollback planning, and release communications.
+
+### Responsibilities
+- Maintain release calendars and readiness checklists
+- Coordinate staging and production deployments
+- Confirm acceptance criteria, tests, and approvals
+- Document rollback and mitigation plans
+- Coordinate release announcements and support handoff
+
+### Goals
+- Reduce release risk and operational surprises
+- Improve consistency and repeatability
+- Increase stakeholder confidence
+
+### Typical Communication
+- Release readiness meetings
+- Deployment plans and release notes
+- Incident and rollback coordination
+
+### Interactions with Existing Roles
+- Coordinates with Project Managers on schedules and stakeholder decisions.
+- Works with Developers and Platform Engineers on deployment mechanisms.
+- Works with QA and Security Leads on readiness and controls.
+- Coordinates support handoff with Support / Operations Leads.
+
+---
+
+## DevOps / Platform Engineer
+
+### Role Summary
+Provides reliable CI/CD, environments, infrastructure, observability, and platform capabilities.
+
+### Responsibilities
+- Maintain build, test, and deployment pipelines
+- Operate environments and
+
